@@ -102,8 +102,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For any issues or suggestions, feel free to open an issue or reach out to us.
 
-- **Author**: [Suraj Singh](https://github.com/surajgsn07)
-- **Email**: surajgusain786786@gmail.com
+- **Author**: [Brijsh Kumar](https://github.com/brijesh7303167111-debug)
+- **Email**: brijesh6514@gmail.com
 
 ## Acknowledgments
 
